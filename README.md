@@ -1,24 +1,22 @@
-        # printf
+# printf
 
-        Custom printf implementation in C (ALX)
+Custom printf (ALX)
 
-        **Author:** Achaq Mohammed Amine ([@ACH4Q](https://github.com/ACH4Q))  
-        **Program / context:** ALX Software Engineering  
-        **Default branch:** `master`
+**Author:** Achaq Mohammed Amine ([@ACH4Q](https://github.com/ACH4Q))  
+**Context:** 1337 / ALX / personal lab work
 
-        ## Overview
+## Overview
 
-        This repository contains coursework and practice code published for learning and portfolio purposes. It is part of Achaq Mohammed Amine's public GitHub history covering software engineering, systems, and security-related projects.
+Re-implement printf — format parsing and variadic arguments in C.
 
 ## Highlights
 
-- Recreates core `printf` behavior in C
-- Format specifier handling and variadic arguments
-- ALX collaborative printf project structure
+- Coursework / lab code for learning and portfolio
+- Organized by exercise folders where applicable
 
-        ## Repository layout
+## Repository layout
 
-        - `.functions1.c.swp`
+- `.functions1.c.swp`
 - `README.md`
 - `_printf.c`
 - `_putchar.c`
@@ -30,15 +28,13 @@
 
 ## Build / run
 
-See source files and any Makefiles in project subfolders.
+See the nearest `Makefile`, scripts, or subject notes inside each folder.
 
-> Exact targets depend on each exercise folder. Prefer the nearest `Makefile` or subject PDF when available.
+## Notes
 
-        ## Notes
+- Prefer the subject PDF or local `Makefile` when instructions differ by folder.
+- Early commits may be student-era — this README is the current entry point.
 
-        - Some directories are standalone exercises; open the folder you care about first.
-        - Commit history may include early student work — the README is the current professional entry point.
+## License
 
-        ## License
-
-        Educational / portfolio use unless a LICENSE file is present in the repository.
+Educational / portfolio use unless a `LICENSE` file is present.
