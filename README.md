@@ -1,12 +1,44 @@
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&pause=1000&width=435&lines=0x11+--%3E+Printf+" alt="Typing SVG" /></a>
+        # printf
 
+        Custom printf implementation in C (ALX)
 
+        **Author:** Achaq Mohammed Amine ([@ACH4Q](https://github.com/ACH4Q))  
+        **Program / context:** ALX Software Engineering  
+        **Default branch:** `master`
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=900&size=30&duration=2000&pause=800&color=00F1F7&multiline=true&width=507&height=151&lines=_________________________________" alt="Typing SVG" /></a>
+        ## Overview
 
+        This repository contains coursework and practice code published for learning and portfolio purposes. It is part of Achaq Mohammed Amine's public GitHub history covering software engineering, systems, and security-related projects.
 
+## Highlights
 
+- Recreates core `printf` behavior in C
+- Format specifier handling and variadic arguments
+- ALX collaborative printf project structure
 
+        ## Repository layout
 
+        - `.functions1.c.swp`
+- `README.md`
+- `_printf.c`
+- `_putchar.c`
+- `functions.c`
+- `functions1.c`
+- `main.c`
+- `main.h`
+- `test.txt`
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=900&size=30&duration=2000&pause=800&color=0600F7&multiline=true&width=507&height=151&lines=welcome+to+your++printf+collab+;cat+team.txt;Flag%7BACH4Q+and+L31L4%7D" alt="Typing SVG" /></a>
+## Build / run
+
+See source files and any Makefiles in project subfolders.
+
+> Exact targets depend on each exercise folder. Prefer the nearest `Makefile` or subject PDF when available.
+
+        ## Notes
+
+        - Some directories are standalone exercises; open the folder you care about first.
+        - Commit history may include early student work — the README is the current professional entry point.
+
+        ## License
+
+        Educational / portfolio use unless a LICENSE file is present in the repository.
